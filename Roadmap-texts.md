@@ -34,15 +34,15 @@
 
 # Road to v0.1X: LLM Refactoring
 ## Goals
-- Create an interface that provides the conversation logic a unified simple access to the different things we want an LLM to provide
+- Create an interface that provides the conversation logic with a unified simple access to the different things we want an LLM to generate
   - Spoken sentences
   - Switching Character
   - Narrations
   - Actions
   - Vision analysis
   - etc.
-- Provide different implementations to this interface that then in turn provide the requested things (or not if unable)
-- By separating these two things clearly we can also separate the creation of these things from their usage in the game and develop them independently
+- Create different implementations to this interface that then in turn provide the requested things (or not if unable)
+- By separating creation and consumption clearly we can develop them independently (like creating the support in the game, even if the LLMs are still triggering it unreliable)
 - Different implementation of these can make us of
   - Specific implementations for different LLM services (OpenAI, OpenRouter, text-gen-webui, koboldcpp, other)
   - Different implementations for ways to get structured output out of LLMs (JSON schema, Tools, function calls, text parsing)
@@ -71,7 +71,7 @@
 - Pretty simple and straightforward refactoring
 - Create a common interface for TTS that then is used by **MantellaSoftware** to generate voicelines
 - Separate implementations for xVASynth and xTTS into different classes that both implement the new TTS interface
-- Maybe create a common abstract base class for both of them if they have stuff incommon 
+- Maybe create a common abstract base class for both of them if they have code in common 
 - This would also allow to more easily create other TTS implementations
 ## Progress
 - None
