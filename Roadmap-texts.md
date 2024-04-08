@@ -80,6 +80,7 @@
 # Road to v0.1X: Switch from `*.csv` to Character Cards V2
 ## Goals
 - Requested feature
+- Original origin maybe too NSFW ?
 - Individual text files make for good support for version control like Git
 - Extendable JSON format
 ## Progress
