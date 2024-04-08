@@ -30,3 +30,67 @@
 - [ ] *F4SE_HTTP*: A plugin that allows Fallout 4 to communicate strongly typed data over HTTP
   - [x] Fallout 4
   - [ ] Fallout 4 VR
+
+
+# Road to v0.1X: LLM Refactoring
+## Goals
+- Create an interface that provides the conversation logic a unified simple access to the different things we want an LLM to provide
+  - Spoken sentences
+  - Switching Character
+  - Narrations
+  - Actions
+  - Vision analysis
+  - etc.
+- Provide different implementations to this interface that then in turn provide the requested things (or not if unable)
+- By separating these two things clearly we can also separate the creation of these things from their usage in the game and develop them independently
+- Different implementation of these can make us of
+  - Specific implementations for different LLM services (OpenAI, OpenRouter, text-gen-webui, koboldcpp, other)
+  - Different implementations for ways to get structured output out of LLMs (JSON schema, Tools, function calls, text parsing)
+  - Different implementations for text parsing
+## Progress
+- None
+
+
+# Road to v0.1X: Plugins
+## Goals
+- Allow **MantellaSoftware** to load plugins on start that extend the existing functionality
+- Creating a plugin would allow to add and develop new implementations without constantly having to change **MantellaSoftware*
+- Create dedicated interfaces in **MantellaSoftware** that plugins can be written against
+  - TTS implementations
+  - STT implementations
+  - LLM implementations
+  - Text parsings
+  - Actions
+  - etc.
+## Progress
+- Tests for a good clean way of dynamically loading and managing modules
+
+
+# Road to v0.1X: Refactor TTS
+## Goals
+- Pretty simple and straightforward refactoring
+- Create a common interface for TTS that then is used by **MantellaSoftware** to generate voicelines
+- Separate implementations for xVASynth and xTTS into different classes that both implement the new TTS interface
+- Maybe create a common abstract base class for both of them if they have stuff incommon 
+- This would also allow to more easily create other TTS implementations
+## Progress
+- None
+
+
+# Road to v0.1X: Switch from `*.csv` to Character Cards V2
+## Goals
+- Requested feature
+- Individual text files make for good support for version control like Git
+- Extendable JSON format
+## Progress
+- Some somewhere
+
+
+# Road to v0.1X: UI for **MantellaSoftware**
+## Goals
+- Have a UI for **MantellaSoftware** that should provide two main features
+  - A guided and structured way to set the `config.ini` values correctly
+  - A chat function that allows to chat with the characters without having to start the game. This would also replace the debug mode
+- As we now have an HTTP server in **MantellaSoftware** a UI running in the browser would be nice
+## Progress
+- None
