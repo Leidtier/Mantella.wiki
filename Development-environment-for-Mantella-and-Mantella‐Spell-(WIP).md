@@ -7,6 +7,7 @@ This guide will teach how to setup an environment to develop for Mantella and Ma
 - CreationKit (installed via Steam)
 ## Optional
 - Git - while not required to just make it run, it is needed if you want to commit your changes to Mantella
+- [Spriggit](https://github.com/Mutagen-Modding/Spriggit) - A tool that is able to turn a `.esp / .esl` into text files and back again, allowing it to be handled by a VCS like Git. Required if commiting changes to `Mantella.esp`
 
 # Setup
 ## Python
