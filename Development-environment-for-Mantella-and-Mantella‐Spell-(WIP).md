@@ -19,6 +19,7 @@ Required Extensions:
 - _Python_ by Microsoft (This should also install _PythonDebugger_ and _Pylance_)
 - Papyrus by Joel Day
   - This also requires an update of the included Papyrus script compiler [Pyro](https://github.com/fireundubh/pyro)
+
 ![grafik](https://github.com/user-attachments/assets/71b64a8e-1241-4b1b-b260-40e2c9d5e6c5)
 
 # Mantella
