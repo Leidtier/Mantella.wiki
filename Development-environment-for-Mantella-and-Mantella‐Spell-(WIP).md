@@ -32,6 +32,7 @@ Required Extensions:
 5. Next we need to install the required python packages. In the top menu click on _Terminal_ -> _New Terminal_
 6. The new terminal opens up in the bottom.
 7. Switch the terminal from _PowerShell_ to _Command Prompt_
+![grafik](https://github.com/user-attachments/assets/17dc7978-ddab-4437-8665-23baafdadabf)
 8. This is the point where you now enter/copy the installation commands from Mantella's github page into the terminal. The commands are:
    1. `py -3.11 -m venv MantellaEnv` (confirm with Enter) -> creates a virtual environment (venv) called `MantellaEnv` inside the folder. In Python a virtual environment creates a separate working space for your project and packages inside it don't interfere with other projects. Visual studio will most likely ask you in the bottom right corner if you want to use this venv, confirm with yes.
    2. `.\MantellaEnv\Scripts\Activate` (confirm with Enter) -> Activates the venv `MantellaEnv`.
