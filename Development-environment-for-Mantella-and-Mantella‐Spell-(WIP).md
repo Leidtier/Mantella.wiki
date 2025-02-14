@@ -33,9 +33,9 @@ Required Extensions:
 6. The new terminal opens up in the bottom.
 7. Switch the terminal from _PowerShell_ to _Command Prompt_
 8. This is the point where you now enter/copy the installation commands from Mantella's github page into the terminal. The commands are:
-  1. `py -3.11 -m venv MantellaEnv` (confirm with Enter) -> creates a virtual environment (venv) called `MantellaEnv` inside the folder. In Python a virtual environment creates a separate working space for your project and packages inside it don't interfere with other projects. Visual studio will most likely ask you in the bottom right corner if you want to use this venv, confirm with yes.
-  2. `.\MantellaEnv\Scripts\Activate` (confirm with Enter) -> Activates the venv `MantellaEnv`.
-  3. `pip install -r requirements.txt` (confirm with Enter) -> pip will install all required python packages listed in the `requirements.txt`
+   1. `py -3.11 -m venv MantellaEnv` (confirm with Enter) -> creates a virtual environment (venv) called `MantellaEnv` inside the folder. In Python a virtual environment creates a separate working space for your project and packages inside it don't interfere with other projects. Visual studio will most likely ask you in the bottom right corner if you want to use this venv, confirm with yes.
+   2. `.\MantellaEnv\Scripts\Activate` (confirm with Enter) -> Activates the venv `MantellaEnv`.
+   3. `pip install -r requirements.txt` (confirm with Enter) -> pip will install all required python packages listed in the `requirements.txt`
 9. Everything is set up now. To run Mantella directly from VSCode, either open the `main.py` in the top folder and press F5 to run it (select _Python_/_Python debugger_ in the top command palette when it pops up), or create a dedicated `launch.json` for the `main.py`
 
 ## Activate Python type checking
