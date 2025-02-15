@@ -59,7 +59,7 @@ On top of VSCode and the CreationKit we also need:
 - SkyUI **AND** the [SkyUI SDK 5.1](https://github.com/schlangster/skyui/wiki)
 - [UIExtensions](https://www.nexusmods.com/skyrimspecialedition/mods/17561) **AND** [BAE](https://www.nexusmods.com/fallout4/mods/78?tab=description) to unpack its scripts from it.
 - The latest [SKSE_HTTP](https://github.com/Leidtier/SKSE_HTTP) plugin, download it from the _Releases_ section of the GitHub
-- The latest [Mantella Launcher](https://github.com/art-from-the-machine/Mantella-SKSE-Launcher) plugin, download it from the _Releases_ section of the GitHub
+- The latest [Mantella Launcher](https://github.com/art-from-the-machine/Mantella-SKSE-Launcher) plugin. Download it from the _Releases_ section of the GitHub. You need both the `MantellaLauncher.dll` and the `Source code.zip`.
 - The rest of Mantella's mod dependencies.
 - Additional helpful mods and tools:
    - SSEEdit
@@ -86,3 +86,5 @@ On top of VSCode and the CreationKit we also need:
 6. Edit the `skyrimse.ppj` in the main folder.
    - Change the value of the variable called `GameFolder` from `{Put the path to your Skyrim main folder here}` to the directory containing the `SkyrimSE.exe` of your development instance, just like in step 5.
    - Change the value of the variable called `ModsFolder` from `{Put the path to your mods folder in MO2 here}` to the `mods` directory of your MO2 instance. Press the _Show open folders menu..._ button in MO2 (see below) and select _Open Mods folder_. Copy the address of this folder into the variable. ![grafik](https://github.com/user-attachments/assets/8f2fd42c-7434-4dd0-bc45-e351552f3df4)
+7. Save your changes to `task.json` and `skyrimse.ppj`. Thats it, you should be all set now.
+8. Press `Crtl + Shift + B` to compile the `.psc` files of MantellaSpell to `.pex`
