@@ -82,11 +82,11 @@ On top of VSCode and the CreationKit we also need:
 
    Note: While the new mod folder will be your working directory, I find it easier if this is not the folder managed by Git. Working with multiple branches seems easier if I just copy the content manually back and forth between this working directory and the different branch folders. But maybe you find another approach that is easier for you.
 4. Position the *MantellaSpellDev* mod further up in your modlist so that the *SKSE_HTTP* and *MantellaLauncher* overwrite the contents of *MantellaSpellDev* (See picture above).
-4. Start VSCode and go to _File_ -> _Open folder..._. Open the mod folder we created in step 3. Trust the authors.   
+5. Start VSCode and go to _File_ -> _Open folder..._. Open the mod folder we created in step 3. Trust the authors.   
    ![grafik](https://github.com/user-attachments/assets/f94361c4-1cf3-4159-9e6e-a6b0bdfaf144)
-5. Edit the `task.json` in the `.vscode` folder. Change the `gamePath` parameter to the folder that contains the `SkyrimSE.exe` of your development instance.
-6. Edit the `skyrimse.ppj` in the main folder.
-   - Change the value of the variable called `GameFolder` from `{Put the path to your Skyrim main folder here}` to the directory containing the `SkyrimSE.exe` of your development instance, just like in step 5.
+6. Edit the `task.json` in the `.vscode` folder. Change the `gamePath` parameter to the folder that contains the `SkyrimSE.exe` of your development instance.
+7. Edit the `skyrimse.ppj` in the main folder.
+   - Change the value of the variable called `GameFolder` from `{Put the path to your Skyrim main folder here}` to the directory containing the `SkyrimSE.exe` of your development instance, just like in step 6.
    - Change the value of the variable called `ModsFolder` from `{Put the path to your mods folder in MO2 here}` to the `mods` directory of your MO2 instance. Press the _Show open folders menu..._ button in MO2 (see below) and select _Open Mods folder_. Copy the address of this folder into the variable. ![grafik](https://github.com/user-attachments/assets/8f2fd42c-7434-4dd0-bc45-e351552f3df4)
-7. Save your changes to `task.json` and `skyrimse.ppj`. Thats it, you should be all set now.
-8. Press `Crtl + Shift + B` to compile the `.psc` files of MantellaSpell to `.pex`
+8. Save your changes to `task.json` and `skyrimse.ppj`. Thats it, you should be all set now.
+9. Press `Crtl + Shift + B` to compile the `.psc` files of MantellaSpell to `.pex`
