@@ -61,13 +61,28 @@ On top of VSCode and the CreationKit we also need:
 - The latest [SKSE_HTTP](https://github.com/Leidtier/SKSE_HTTP) plugin, download it from the _Releases_ section of the GitHub
 - The latest [Mantella Launcher](https://github.com/art-from-the-machine/Mantella-SKSE-Launcher) plugin, download it from the _Releases_ section of the GitHub
 - The rest of Mantella's mod dependencies.
+- Additional helpful mods and tools:
+   - SSEEdit
+   - A crash logger.
+   - [**More Informative Console**](https://www.nexusmods.com/skyrimspecialedition/mods/19250) to better inspect actors in the game
 
 ## Setup
 1. Start out with creating a new instance in MO2 called _Skyrim Mantella Development_. I am developing on the latest version of Skyrim but older versions should work as well.
 2. Install Mantella's mod requirements into this new profile. (Details below)
    ![grafik](https://github.com/user-attachments/assets/677b6a03-952d-41cd-8ae5-c7e1170957d5)
    - **SKSE**: Create a new empty mod called **SKSE64**. Open the downloaded zip file of SKSE. It contains a folder called `Data`. Copy the __contents__ of the `Data` folder into the folder of the new mod you just created. The mod folder should now contain a folder called `Scripts` that contains the `.pex` files and another folder called `Source` that contains the corresponding `.psc` files.
-   - **SkyUI SDK**: just as with SKSE above, create an empty mod and call it _SkyUI SDK_. Open the SkyUI SDK `.zip/.7z` that you downloaded and copy the `Scripts` folder into the new mod.
+   - **SkyUI SDK**: just as with SKSE above, create an empty mod and call it `SkyUI_5.1_SDK`. Open the SkyUI SDK `.zip/.7z` that you downloaded and copy the `Scripts` folder into the new mod.
+   - **SkyUI**: Install like a normal mod.
    - **UIExtensions**: Install mod as usual. Use BAE (link above) to extract the `scripts` folder from the `UIExtensions.bsa`. The extracted `scripts` folder should be right next to the `UIExtensions.bsa` and `UIExtensions.esp` in the folder of the mod.
    - **SKSE_HTTP**: Install **SKSE_HTTP** like a normal mod.
    - **MantellaLauncher**: Download both the `MantellaLaucnher.dll` and the `Source code.zip` from the link above. Create a new empty mod called *MantellaLauncher*. Extract the `Scripts` folder from the `Source code.zip` to the new mod folder. Next to the `Scripts` folder create a new folder called `SKSE` that contain a folder called `Plugins` and copy the `MantellaLaucnher.dll` into this `Plugins` folder.
+   - **Address library**: Install Address library as a normal mod.
+   
+3. Clone the **Mantella-Spell** repository or download it's source code. Create a new empty mod called *MantellaSpellDev* in MO2. Copy the contents of the downloaded repository into the new mod without the `Spriggit_data` folder. Later you will not want to copy the `.vscode` folder or the `skyrimse.ppj` back and forth and keep them.
+   Note: While the new mod folder will be your working directory, I find it easier if this is not the folder managed by Git. Working with multiple branches seems easier if I just copy the content manually back and forth between this working directory and the different branch folders. But maybe you find another approach easier to handle.
+4. Start VSCode and go to _File_ -> _Open folder..._. Open the mod folder we created in step 3. Trust the authors.   
+   ![grafik](https://github.com/user-attachments/assets/f94361c4-1cf3-4159-9e6e-a6b0bdfaf144)
+5. Edit the `task.json` in the `.vscode` folder. Change the `gamePath` parameter to the folder that contains the `SkyrimSE.exe` of your development instance.
+6. Edit the `skyrimse.ppj` in the main folder.
+   - Change the value of the variable called `GameFolder` from `{Put the path to your Skyrim main folder here}` to the directory containing the `SkyrimSE.exe` of your development instance, just like in step 5.
+   - Change the value of the variable called `ModsFolder` from `{Put the path to your mods folder in MO2 here}` to the `mods` directory of your MO2 instance. Press the _Show open folders menu..._ button in MO2 (see below) and select _Open Mods folder_. Copy the address of this folder into the variable. ![grafik](https://github.com/user-attachments/assets/8f2fd42c-7434-4dd0-bc45-e351552f3df4)
