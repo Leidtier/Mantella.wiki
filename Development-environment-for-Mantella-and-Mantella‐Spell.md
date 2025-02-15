@@ -70,7 +70,7 @@ On top of VSCode and the CreationKit we also need:
 1. Start out with creating a new instance in MO2 called _Skyrim Mantella Development_. I am developing on the latest version of Skyrim but older versions should work as well.
 2. Install Mantella's mod requirements into this new profile. (Details below)
    ![grafik](https://github.com/user-attachments/assets/677b6a03-952d-41cd-8ae5-c7e1170957d5)
-   - **SKSE**: Create a new empty mod called **SKSE64**. Open the downloaded zip file of SKSE. It contains a folder called `Data`. Copy the __contents__ of the `Data` folder into the folder of the new mod you just created. The mod folder should now contain a folder called `Scripts` that contains the `.pex` files and another folder called `Source` that contains the corresponding `.psc` files.
+   - **SKSE**: Create a new empty mod called **SKSE64**. Open the downloaded zip file of SKSE. It contains a folder called `Data`. Copy the __contents__ of the `Data` folder into the folder of the new mod you just created. The mod folder should now contain a folder called `Scripts` that contains the `.pex` files and another folder called `Source` within that contains the corresponding `.psc` files.
    - **SkyUI SDK**: just as with SKSE above, create an empty mod and call it `SkyUI_5.1_SDK`. Open the SkyUI SDK `.zip/.7z` that you downloaded and copy the `Scripts` folder into the new mod.
    - **SkyUI**: Install like a normal mod.
    - **UIExtensions**: Install mod as usual. Use BAE (link above) to extract the `scripts` folder from the `UIExtensions.bsa`. The extracted `scripts` folder should be right next to the `UIExtensions.bsa` and `UIExtensions.esp` in the folder of the mod.
