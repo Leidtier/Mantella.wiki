@@ -81,7 +81,7 @@ On top of VSCode and the CreationKit we also need:
 3. Clone the **Mantella-Spell** repository or download it's source code. Create a new empty mod called `MantellaSpellDev` in MO2. Copy the contents of the downloaded repository into the new mod without the `Spriggit_data` folder. Later you will not want to copy the `.vscode` folder or the `skyrimse.ppj` back and forth but keep them (you will need to edit with paths on your own system. See steps 6 and 7 below.)
 
    Note: While the new mod folder will be your working directory, I find it easier if this is not the folder managed by Git. Working with multiple branches seems easier if I just copy the content manually back and forth between this working directory and the different branch folders. But maybe you find another approach that is easier for you.
-4. Position the *MantellaSpellDev* mod further up in your modlist so that the *SKSE_HTTP* and *MantellaLauncher* overwrite the contents of *MantellaSpellDev* (See picture above).
+4. Position the `MantellaSpellDev` mod further up in your modlist so that the `SKSE_HTTP` and `MantellaLauncher` overwrite the contents of `MantellaSpellDev` (See image above).
 5. Start VSCode and go to _File_ -> _Open folder..._. Open the mod folder we created in step 3. Trust the authors.   
    ![grafik](https://github.com/user-attachments/assets/f94361c4-1cf3-4159-9e6e-a6b0bdfaf144)
 6. Edit the `task.json` in the `.vscode` folder. Change the `gamePath` parameter to the folder that contains the `SkyrimSE.exe` of your development instance.
